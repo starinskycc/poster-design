@@ -11,7 +11,7 @@
 
 <script lang="ts" setup>
 import { storeToRefs } from 'pinia'
-import { onMounted, onUnmounted } from 'vue'
+import { onMounted, onUnmounted, nextTick } from 'vue'
 import { useFabricStore, useMainStore, useTemplatesStore } from '@/store'
 import { useRouter } from 'vue-router'
 import { unzip } from "@/utils/crypto"

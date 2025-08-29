@@ -27,7 +27,7 @@
 
 <script lang="ts" setup>
 import { Search } from "@element-plus/icons-vue"
-import { onMounted, ref } from "vue"
+import { onMounted, ref, nextTick } from "vue"
 import { getTemplateDetailPages } from '@/api/template'
 import { TemplateItem } from '@/api/template/types'
 import { useTemplatesStore } from '@/store'
